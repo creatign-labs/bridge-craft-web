@@ -1,8 +1,8 @@
 // Real Bridge Craft photography & documents extracted from the 2026 Company Profile.
 import logoMark from "./logo-mark.png";
 import logoMarkDark from "./logo-mark-dark.png";
-import extendedLogo from "../brand/bridgecraft-extended-logo.png.asset.json";
-import extendedLogoDark from "../brand/bridgecraft-extended-logo-dark.png.asset.json";
+import extendedLogo from "../brand/bridgecraft-extended-logo.png";
+import extendedLogoDark from "../brand/bridgecraft-extended-logo-dark.png";
 import companyProfile from "../documents/bridge-craft-company-profile-2026.pdf.asset.json";
 import marineBridgeSite from "./marine-bridge-site.jpg";
 import marineGeotechTeam from "./marine-geotech-team.jpg";
@@ -25,8 +25,8 @@ import retrofitFootingLayout from "./retrofit-footing-layout.jpg";
 export const bcAssets = {
   logoMark,
   logoMarkDark,
-  extendedLogo: extendedLogo.url,
-  extendedLogoDark: extendedLogoDark.url,
+  extendedLogo,
+  extendedLogoDark,
   companyProfile: companyProfile.url,
   marineBridgeSite,
   marineGeotechTeam,
